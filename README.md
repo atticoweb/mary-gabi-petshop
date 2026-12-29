@@ -2,7 +2,7 @@
 
 Site responsivo para um petshop, com apresentação da loja, produtos, serviços e contato. É um projeto conceitual, criado durante o curso técnico na ETEC e redesenhado para o meu portfólio.
 
-**Demonstração online:** https://kayque2203.github.io/mary-gabi-petshop/
+**Demonstração online:** https://atticoweb.github.io/mary-gabi-petshop/
 
 > Mary & Gabi Petshop é uma marca fictícia. Os produtos e preços são apenas demonstrativos.
 
