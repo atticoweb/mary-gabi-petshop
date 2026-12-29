@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mary &amp; Gabi Petshop | Banho, tosa e acessórios</title>
+    <meta name="description" content="Banho e tosa, ração e acessórios, com atendimento pelo WhatsApp.">
+    <meta name="robots" content="noindex">
+    <link rel="icon" href="img/patinha-preta.png">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+<header class="topo">
+  <a href="#inicio"><img src="img/logo-mari-e-gabi-petshop.svg" alt="Mary &amp; Gabi Petshop"></a>
+  <nav><a href="#sobre">Sobre</a><a href="#produtos">Produtos</a><a href="#servicos">Serviços</a><a class="btn" href="#contato">Contato</a></nav>
+</header>
+<main id="inicio">
+<section class="faixa">
+  <div class="container duas">
+    <div>
+      <h1>Cuidado e carinho para o seu melhor amigo</h1>
+      <p>Banho e tosa, ração e acessórios em um só lugar, com atendimento combinado pelo WhatsApp.</p>
+      <a class="btn" href="#contato">Falar com a loja</a>
+    </div>
+    <img class="foto" src="img/img-sobre.jpg" alt="Filhotes de cachorro juntos em uma caminha">
+  </div>
+</section>
+<section id="sobre" class="container centro">
+  <h2>Sobre nós</h2>
+  <p>A Mary &amp; Gabi Petshop é uma loja de bairro pensada para quem trata o pet como parte da família: atendimento próximo, produtos escolhidos com cuidado e um ambiente tranquilo para cada animal.</p>
+</section>
+<section id="produtos" class="container centro">
+  <h2>Produtos em destaque</h2>
+  <p>Itens para o banho, o descanso e a alimentação.</p>
+  <div class="grade">
+      <article class="produto">
+        <figure><img src="img/produto-1.jpg" alt="Shampoo para cães"></figure>
+        <h3>Shampoo para cães</h3><p class="preco">R$ 34,90</p>
+        <a href="#contato" class="btn comprar">Comprar</a>
+      </article>
+      <article class="produto">
+        <figure><img src="img/produto-2.jpg" alt="Casinha plástica"></figure>
+        <h3>Casinha plástica</h3><p class="preco">R$ 169,90</p>
+        <a href="#contato" class="btn comprar">Comprar</a>
+      </article>
+      <article class="produto">
+        <figure><img src="img/produto-3.jpg" alt="Comedouro inox"></figure>
+        <h3>Comedouro inox</h3><p class="preco">R$ 29,90</p>
+        <a href="#contato" class="btn comprar">Comprar</a>
+      </article>
+  </div>
+</section>
+<section id="servicos" class="faixa">
+  <div class="container centro">
+    <h2>Serviços</h2>
+    <p>Banho e tosa, ração e acessórios. Valores e horários são combinados pelo WhatsApp.</p>
+    <div class="grade">
+      <img class="foto" src="img/img-galeria-1.jpg" alt="Cachorro deitado em uma cama verde na loja">
+      <img class="foto" src="img/img-galeria-3.jpg" alt="Dois cachorros na área de banho">
+      <img class="foto" src="img/img-galeria-4.jpg" alt="Dois cachorros depois do banho">
+    </div>
+  </div>
+</section>
+    <section id="contato">
+        <div class="container">
+            <div class="centro">
+                <h2>Contato</h2>
+                <p>Fale com a loja pelo formulário. Ao enviar, abrimos uma conversa no WhatsApp com a sua mensagem.</p>
+                
+            </div>
+
+            <div class="flex-container">
+                <div class="col">
+                    <form id="f">
+                        <label for="name">
+                            <strong>Nome:</strong>
+                            <input type="text" id="name" required placeholder="Insira o seu nome completo">
+                        </label>
+                        <label for="tel">
+                            <strong>Telefone:</strong>
+                            <input type="tel" id="tel" placeholder="DDD + número">
+                        </label>
+                        <label for="signed">
+                            <strong>Assunto:</strong>
+                            <input type="text" id="signed" placeholder="Insira aqui o assunto da mensagem">
+                        </label>
+                        <label for="msg">
+                            <strong>Mensagem:</strong>
+                            <textarea name="msg" id="msg" cols="30" rows="10"
+                                placeholder="Insira aqui sua mensagem"></textarea>
+                        </label>
+                        <div>
+                            <button class="btn" type="submit">
+                                Enviar pelo WhatsApp
+                            </button>
+                        </div>
+                    </form>
+                </div>
+                <div class="col">
+                    
+                    <h3>Como funciona</h3>
+                    <p>Envie o nome do seu pet, o porte e o serviço ou produto que procura. A conversa continua pelo WhatsApp, onde combinamos valores, dia e horário.</p>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>Mary &amp; Gabi Petshop. Projeto de portfólio desenvolvido por Kayque Attico da Silva.</p>
+    </footer>
+
+
+<script src="../../config.js"></script>
+    <script>
+    (function(){var n=(window.SITE||{}).whatsapp;
+    function go(t){if(!n){alert("Demonstração: nenhuma mensagem é enviada.");return}window.open("https://wa.me/"+n+"?text="+encodeURIComponent(t+" (via site Mary & Gabi Petshop)"),"_blank","noopener")}
+    document.getElementById("f").addEventListener("submit",function(e){e.preventDefault();go("Olá! Sou "+document.getElementById("name").value+". Assunto: "+document.getElementById("signed").value+". "+document.getElementById("msg").value)});
+    document.querySelectorAll(".comprar").forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var p=a.closest(".produto");go("Olá! Quero comprar: "+p.querySelector("h3").textContent+" - "+p.querySelector(".preco").textContent)})});
+    })();
+    </script>
+</body>
+
+</html>
